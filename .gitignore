@@ -1,5 +1,10 @@
-# Object file
-*.o
+# Build output
+.gradle/
+build/
+app/build/
+local.properties
+.idea/
+*.iml
 
-# Ada Library Information
-*.ali
+# Firebase credentials/configuration are environment-specific and must not be committed.
+app/google-services.json

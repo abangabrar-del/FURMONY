@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">FURMONY</string>
+    <!-- Replace with the Web OAuth client ID from your Firebase/Google configuration. -->
+    <string name="google_web_client_id" translatable="false">REPLACE_WITH_WEB_CLIENT_ID</string>
+</resources>
